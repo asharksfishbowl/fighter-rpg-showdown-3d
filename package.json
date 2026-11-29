@@ -2,6 +2,7 @@
   "name": "fighter-rpg-showdown-3d",
   "private": true,
   "version": "0.1.0",
+  "description": "2.5D neon fighter RPG with shark fighters, empire map, and XP — play at asharksfishbowl.com/arena/",
   "type": "module",
   "scripts": {
     "dev": "vite --port 3851 --host 127.0.0.1",
